@@ -1,0 +1,2 @@
+# Netscape HTTP Cookie File
+# Is file ko apni exported YouTube cookies se replace karo (README dekho).
